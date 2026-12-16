@@ -1,8 +1,8 @@
 
 {
-  "versionName": "0.9.1",
-  "versionCode": 10,
-  "apkUrl": "https://github.com/lagartixarica7-jpg/songd-updates/releases/download/v0.9.1/app-debug.apk",
-  "sha256": "2eaf4cf30bc2e2c01664676468551c024b3d2df8a35d93026095bcd50fca9f74",
-  "releaseNotes": "SongD v0.9.1 introduces improved mobile navigation, a dedicated Update Center, improved scrolling, and update checking."
+  "versionName": "1.0",
+  "versionCode": 11,
+  "apkUrl": "https://github.com/lagartixarica7-jpg/songd-updates/releases/download/v1.0/songd-v1.0.apk",
+  "sha256": "81868FBD31A8B5698619E1E7DF137D6F98A0FD3734935C00FA8063A78DAE6AB5",
+  "releaseNotes": "SongD v1.0 introduces a Favorites system, scheduled Sleep Timer, and Android lock-screen and notification playback controls."
 }
