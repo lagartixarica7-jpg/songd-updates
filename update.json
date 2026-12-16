@@ -1,7 +1,8 @@
+
 {
-  "versionName": "0.9",
-  "versionCode": 9,
-  "apkUrl": "https://github.com/lagartixarica7-jpg/songd-updates/releases/download/v0.9/songd-v0.9.apk",
-  "sha256": "17f61c0609a0f9763373ee998ade5322c72338ebe3f8a44aaa5e5675b8838876",
-  "releaseNotes": "SongD v0.9 is the first public Android release. Includes the Literature Club-inspired interface, music library, playlists, artist recognition, immersive player, smart metadata cleanup, and the initial in-app update checker."
+  "versionName": "0.9.1",
+  "versionCode": 10,
+  "apkUrl": "https://github.com/lagartixarica7-jpg/songd-updates/releases/download/v0.9.1/songd-v0.9.1.apk",
+  "sha256": "2EAF4CF30BC2E2C01664676468551C024B3D2DF8A35D93026095BCD50FCA9F74",
+  "releaseNotes": "SongD v0.9.1 introduces improved mobile navigation, a dedicated Update Center, improved scrolling, and update checking."
 }
